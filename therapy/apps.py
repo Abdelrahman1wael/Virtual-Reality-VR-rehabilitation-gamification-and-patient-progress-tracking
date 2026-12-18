@@ -1,0 +1,10 @@
+from django.apps import AppConfig
+
+
+class TherapyConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "therapy"
+    verbose_name = "VR Cerebral Palsy Rehabilitation"
+
+    def ready(self):
+        import therapy.config.admin  # noqa: F401
