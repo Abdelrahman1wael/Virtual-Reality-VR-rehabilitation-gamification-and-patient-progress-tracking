@@ -7,3 +7,5 @@ reports/
 .venv/
 venv/
 .env
+
+.bevel/do_not_share

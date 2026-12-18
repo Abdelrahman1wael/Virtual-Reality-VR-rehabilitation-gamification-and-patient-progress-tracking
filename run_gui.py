@@ -8,6 +8,9 @@ import django
 
 
 def main():
+    project_root = os.path.dirname(os.path.abspath(__file__))
+    if project_root not in sys.path:
+        sys.path.insert(0, project_root)
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "therapy.config.settings")
     django.setup()
 

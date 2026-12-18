@@ -1,0 +1,123 @@
+{
+  "fileInfos" : [ {
+    "path" : "pyqt6_app\\__init__.py",
+    "modificationInfo" : {
+      "contentHash" : -789200053,
+      "lastModified" : 1797608491965
+    },
+    "linesOfCode" : 4
+  }, {
+    "path" : "pyqt6_app\\analytics_widget.py",
+    "modificationInfo" : {
+      "contentHash" : 1604395734,
+      "lastModified" : 1797608493679
+    },
+    "linesOfCode" : 191
+  }, {
+    "path" : "pyqt6_app\\main_window.py",
+    "modificationInfo" : {
+      "contentHash" : 232561592,
+      "lastModified" : 1797608494394
+    },
+    "linesOfCode" : 731
+  }, {
+    "path" : "pyqt6_app\\therapist_plan_widget.py",
+    "modificationInfo" : {
+      "contentHash" : -1726146640,
+      "lastModified" : 1797608494960
+    },
+    "linesOfCode" : 249
+  }, {
+    "path" : "pyqt6_app\\vr_viewport.py",
+    "modificationInfo" : {
+      "contentHash" : -1619501595,
+      "lastModified" : 1797608457717
+    },
+    "linesOfCode" : 223
+  }, {
+    "path" : "run_gui.py",
+    "modificationInfo" : {
+      "contentHash" : 1121507690,
+      "lastModified" : 1797608382821
+    },
+    "linesOfCode" : 38
+  }, {
+    "path" : "therapy\\__init__.py",
+    "modificationInfo" : {
+      "contentHash" : 413,
+      "lastModified" : 1797605624174
+    },
+    "linesOfCode" : 1
+  }, {
+    "path" : "therapy\\migrations\\0001_initial.py",
+    "modificationInfo" : {
+      "contentHash" : 1348875486,
+      "lastModified" : 1797608195475
+    },
+    "linesOfCode" : 158
+  }, {
+    "path" : "therapy\\migrations\\__init__.py",
+    "modificationInfo" : {
+      "contentHash" : 0,
+      "lastModified" : 1797608195440
+    },
+    "linesOfCode" : 0
+  }, {
+    "path" : "therapy\\services\\__init__.py",
+    "modificationInfo" : {
+      "contentHash" : 413,
+      "lastModified" : 1797605624207
+    },
+    "linesOfCode" : 1
+  }, {
+    "path" : "therapy\\services\\motion_analysis.py",
+    "modificationInfo" : {
+      "contentHash" : -1439519128,
+      "lastModified" : 1797605624189
+    },
+    "linesOfCode" : 89
+  }, {
+    "path" : "therapy\\services\\pdf_report.py",
+    "modificationInfo" : {
+      "contentHash" : 966483465,
+      "lastModified" : 1797605624193
+    },
+    "linesOfCode" : 93
+  }, {
+    "path" : "therapy\\services\\progress_prediction.py",
+    "modificationInfo" : {
+      "contentHash" : 392199761,
+      "lastModified" : 1797605624198
+    },
+    "linesOfCode" : 60
+  }, {
+    "path" : "therapy\\services\\seed_data.py",
+    "modificationInfo" : {
+      "contentHash" : 1035320085,
+      "lastModified" : 1797605624203
+    },
+    "linesOfCode" : 128
+  }, {
+    "path" : "therapy\\tests.py",
+    "modificationInfo" : {
+      "contentHash" : -1718164050,
+      "lastModified" : 1797608537818
+    },
+    "linesOfCode" : 29
+  }, {
+    "path" : "therapy\\tests\\__init__.py",
+    "modificationInfo" : {
+      "contentHash" : 413,
+      "lastModified" : 1797606059370
+    },
+    "linesOfCode" : 1
+  }, {
+    "path" : "therapy\\tests\\test_services.py",
+    "modificationInfo" : {
+      "contentHash" : -753926653,
+      "lastModified" : 1797605937033
+    },
+    "linesOfCode" : 28
+  } ],
+  "appVersion" : "1.3.0"
+}
